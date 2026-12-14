@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Developer | Benedick Tiaga</title>
+  <meta name="description" content="Full stack projects by Benedick Tiaga: Next.js, TypeScript, APIs, and AI tools built for real businesses." />
+  <meta property="og:title" content="Developer | Benedick Tiaga" />
+  <meta property="og:description" content="Full stack projects by Benedick Tiaga: Next.js, TypeScript, APIs, and AI tools built for real businesses." />
+  <meta property="og:type" content="website" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="lead-funnel-v2.js" defer></script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand"><span class="brand-mark">BT</span><span class="brand-copy"><span>Benedick Tiaga</span><small>Digital operations partner</small></span></a>
+      <nav class="nav-links" aria-label="Primary navigation"><a href="index.html">Home</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="developer.html" aria-current="page">Developer</a><a href="about.html">About</a><a href="contact.html#project-inquiry" class="nav-cta">Start Project Inquiry</a><a href="contact.html#contact-details">Contact</a></nav>
+    </div>
+  </header>
+  <main id="top">
+<section class="page-hero"><div class="container">
+<p class="eyebrow">Developer work</p>
+<h1>I build full stack tools that fix real business problems.</h1>
+<p class="hero-copy">I spent 5 years on the business side of remote teams: sales ops, CRM, real estate, eCommerce. Now I build the software those teams need. Next.js, TypeScript, Node, Postgres, and third party APIs, shipped on Vercel, built with AI coding tools every day.</p>
+<div class="hero-actions"><a class="button button-primary" href="#projects">See projects</a><a class="button button-secondary" href="https://github.com/SyakNiPrimo" target="_blank" rel="noreferrer">GitHub</a></div>
+<div class="signal-row" aria-label="Stack"><span>Next.js</span><span>TypeScript</span><span>Node.js</span><span>Postgres / Supabase</span><span>REST APIs</span><span>Vercel</span><span>Claude API</span></div>
+</div></section>
+
+<section class="band-white" id="projects"><div class="container">
+<div class="section-header"><p class="section-kicker">Projects</p><h2>Built end to end, in production use.</h2><p>Most of this code is private because it runs real client businesses. Happy to walk through any of it on a call or screen share.</p></div>
+<div class="grid grid-2">
+
+<article class="card project-card"><div class="project-body">
+<h3>Sales pipeline dashboard</h3>
+<p><strong>Problem:</strong> Sales leaders at a US supplements company checked two CRMs by hand to get one set of numbers.</p>
+<p><strong>What I built:</strong> A dashboard that pulls deals from the HubSpot CRM API and computes 13 pipeline reports: open pipeline, closed won and lost, loss reasons, and weekly numbers per rep.</p>
+<p><strong>Decisions:</strong> Read only by design, so it can never change CRM data. The API token stays on the server. Results are cached for 2 minutes so the CRM is not hit on every page view. Every report was checked against numbers from the live portal before release. Salesforce is the next phase.</p>
+<div class="tag-row"><span class="tag">Next.js 14</span><span class="tag">TypeScript</span><span class="tag">HubSpot API</span><span class="tag">Zod</span><span class="tag">Vercel</span></div>
+</div></article>
+
+<article class="card project-card"><div class="project-body">
+<h3>Real estate listing automation</h3>
+<p><strong>Problem:</strong> A 21 agent real estate team made every listing post by hand: read the MLS email, build the graphic, write the caption.</p>
+<p><strong>What I built:</strong> An app that scans Gmail for MLS listing emails, parses them, and saves each listing to Postgres. It then fills a Canva template through the Canva Connect API and drafts the caption with the Claude API.</p>
+<p><strong>Decisions:</strong> Listings are deduplicated by MLS number, so a repeat email never makes a double post. Each listing status maps to its own template page. The app tracks what is already posted.</p>
+<div class="tag-row"><span class="tag">Next.js</span><span class="tag">Gmail API</span><span class="tag">Canva Connect API</span><span class="tag">Postgres</span><span class="tag">Claude API</span></div>
+</div></article>
+
+<article class="card project-card"><div class="project-body">
+<h3>Shift checklist app</h3>
+<p><strong>Problem:</strong> I work night shifts for three US clients. Calendar checklists could not be ticked, and end of day reports took time to write.</p>
+<p><strong>What I built:</strong> An installable web app that works offline. Ticks sync across phone, tablet, and laptop. It shows the next meeting from Google Calendar and writes each client's end of day report in one tap. Claude turns pasted client messages into tasks and drafts replies to rental leads.</p>
+<p><strong>Decisions:</strong> No framework and no build step, to keep it fast. Lists reset at noon Manila time so a night shift stays on one list. If the AI is down, every feature falls back to a plain version.</p>
+<div class="tag-row"><span class="tag">JavaScript</span><span class="tag">PWA</span><span class="tag">Vercel Functions</span><span class="tag">Redis</span><span class="tag">Claude API</span></div>
+</div></article>
+
+<article class="card project-card"><div class="project-body">
+<h3>Command center</h3>
+<p><strong>Problem:</strong> I needed one place to run my projects, tasks, approvals, and alerts from my phone.</p>
+<p><strong>What I built:</strong> A login protected dashboard with 15 database tables, row level security, and separate staging and production environments. A chat lets me give commands in English, Tagalog, or Taglish.</p>
+<p><strong>Decisions:</strong> The AI only proposes. A deterministic parser checks every proposal, and nothing runs until I confirm. An early version exposed a secret on the client side. I fixed it, and now every key stays on the server.</p>
+<div class="tag-row"><span class="tag">Next.js 14</span><span class="tag">TypeScript</span><span class="tag">Supabase</span><span class="tag">Auth + RLS</span><span class="tag">Claude API</span></div>
+</div></article>
+
+<article class="card project-card"><img src="sold3x-preview.png" alt="SOLD3X website preview" class="project-image" /><div class="project-body">
+<h3>SOLD3X lead capture website</h3>
+<p>A real estate site with a seller quiz and contact forms. Every lead goes straight into Follow Up Boss through its API, so agents can respond fast.</p>
+<div class="tag-row"><span class="tag">Follow Up Boss API</span><span class="tag">Forms</span><span class="tag">Lead routing</span></div>
+<div class="project-meta"><a class="project-link" href="https://sold3x.com/" target="_blank" rel="noreferrer">View live site</a></div>
+</div></article>
+
+<article class="card project-card"><img src="cupofjoy-preview.png" alt="Cup of Joy website preview" class="project-image" /><div class="project-body">
+<h3>Cup of Joy website and ops app</h3>
+<p>The website for my own food and beverage shop, plus an ops app for staff attendance with QR check in, payroll logic, and POS workflow.</p>
+<div class="tag-row"><span class="tag">Web app</span><span class="tag">QR check in</span><span class="tag">Payroll logic</span></div>
+<div class="project-meta"><a class="project-link" href="https://www.cupofjoy2506.shop/" target="_blank" rel="noreferrer">View live website</a></div>
+</div></article>
+
+</div></div></section>
+
+<section class="band-ink"><div class="container feature-split">
+<div class="section-header"><p class="section-kicker">How I work</p><h2>AI writes code fast. I make sure it is right.</h2><p>I use Claude Code every day. Here is how I keep the output safe and correct.</p></div>
+<div class="grid grid-2">
+<article class="card"><h3>Brief first</h3><p>I write the business problem, the data, and the rules before any code. AI works best with a clear spec.</p></article>
+<article class="card"><h3>Review everything</h3><p>I read every change and test it on staging. I check the numbers against the real source before I ship.</p></article>
+<article class="card"><h3>Secrets stay on the server</h3><p>API keys never reach the browser. Tools get read only access unless they truly need more.</p></article>
+<article class="card"><h3>AI proposes, code decides</h3><p>When an app uses AI, the model suggests and normal code validates. Every AI feature has a plain fallback.</p></article>
+</div></div></section>
+
+<section><div class="container final-cta"><h2>Want to see the code?</h2><p>I can walk you through any project on a screen share.</p><div class="page-actions"><a class="button button-primary" href="mailto:benedick.tiaga04@gmail.com">Email me</a><a class="button button-outline" href="https://www.linkedin.com/in/benedick-tiaga-jr-51b253248/" target="_blank" rel="noreferrer">LinkedIn</a></div></div></section>
+</main>
+  <footer class="site-footer"><div class="container"><div class="footer-main"><div><a href="index.html" class="footer-logo"><span class="brand-mark">BT</span><span>Benedick Tiaga<small>Digital operations support</small></span></a><p class="footer-copy">Practical website, automation, backend, and content support for business owners, agencies, and growing teams.</p><div class="footer-badges" aria-label="Core services"><span class="footer-badge">Websites</span><span class="footer-badge">Automation</span><span class="footer-badge">Backend support</span><span class="footer-badge">Content support</span></div></div><div class="footer-col"><h3>Services</h3><a href="services.html#websites">Website updates</a><a href="services.html#lead-flow">Lead flow support</a><a href="services.html#automation">Workflow automation</a><a href="services.html#backend">Backend admin</a><a href="work.html#videos">Video editing</a></div><div class="footer-col"><h3>Company</h3><a href="index.html">Home</a><a href="services.html">Services</a><a href="work.html">Work</a><a href="about.html">About</a><a href="contact.html#project-inquiry">Start Project Inquiry</a></div><div class="footer-col"><h3>Contact</h3><a href="contact.html#contact-details">Contact details</a><a href="mailto:benedick.tiaga04@gmail.com">Email</a><a href="https://www.linkedin.com/in/benedick-tiaga-jr-51b253248/" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/SyakNiPrimo" target="_blank" rel="noreferrer">GitHub</a><span>Complete the project inquiry first, then choose the right next step.</span></div></div><div class="footer-bottom"><span>&copy; <span id="year"></span> Benedick Tiaga. Built for GitHub Pages.</span><span>Helping businesses hand off digital work that slows them down.</span></div></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  
+</body>
+</html>
+

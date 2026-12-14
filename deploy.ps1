@@ -17,6 +17,7 @@ $siteFiles = @(
   "index.html",
   "services.html",
   "work.html",
+  "developer.html",
   "about.html",
   "book.html",
   "contact.html",
