@@ -28,6 +28,7 @@ $siteFiles = @(
   "hero-operations.png",
   "cupofjoy-preview.png",
   "sold3x-preview.png",
+  "mia-preview.jpg",
   ".nojekyll"
 )
 
